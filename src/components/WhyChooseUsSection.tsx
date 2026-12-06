@@ -15,7 +15,7 @@ export const WhyChooseUsSection: FC = () => {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="The Rathore Advantage"
-          title="WHY CHOOSE RATHORE DIGITALS?"
+          title="WHY CHOOSE N.S.RATHORE DIGITALS?"
           subtitle="Built on strategic precision, intelligent automation, and measurable accountability for businesses ready to scale."
         />
 

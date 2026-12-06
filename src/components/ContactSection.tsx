@@ -132,7 +132,7 @@ export const ContactSection: FC<ContactSectionProps> = ({ preselectedService }) 
 
       setStatus('success');
       setStatusMessage(
-        'Thank you! Your inquiry has been sent to Rathore Digitals. Our team will connect with you shortly.'
+        'Thank you! Your inquiry has been sent to N.S.Rathore Digitals. Our team will connect with you shortly.'
       );
       setValues({
         fullName: '',
@@ -151,7 +151,7 @@ export const ContactSection: FC<ContactSectionProps> = ({ preselectedService }) 
   };
 
   const whatsappSummaryUrl = getWhatsAppUrl(
-    `Hello Rathore Digitals, I am interested in ${values.serviceRequired || 'your services'}.${
+    `Hello N.S.Rathore Digitals, I am interested in ${values.serviceRequired || 'your services'}.${
       values.fullName ? ` Name: ${values.fullName}.` : ''
     }${values.companyName ? ` Company: ${values.companyName}.` : ''}`
   );
@@ -185,7 +185,7 @@ export const ContactSection: FC<ContactSectionProps> = ({ preselectedService }) 
           >
             <div className="luxury-card rounded-3xl p-7 sm:p-8">
               <h3 className="font-display text-2xl font-bold text-white mb-2">
-                Connect With <span className="text-gold-gradient">Rathore Digitals</span>
+                Connect With <span className="text-gold-gradient">N.S.Rathore Digitals</span>
               </h3>
               <p className="text-sm text-[#B8B8B8] leading-relaxed mb-7">
                 Reach out for a free consultation, custom digital growth roadmap, or instant
@@ -261,7 +261,7 @@ export const ContactSection: FC<ContactSectionProps> = ({ preselectedService }) 
 
               <div className="mt-7 pt-6 border-t border-white/10">
                 <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#B8B8B8] mb-3.5">
-                  Follow Rathore Digitals
+                  Follow N.S.Rathore Digitals
                 </p>
                 <SocialLinks />
               </div>

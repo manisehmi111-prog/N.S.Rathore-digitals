@@ -165,7 +165,7 @@ export const HeroSection: FC<HeroSectionProps> = ({
                       <p className="text-xs font-semibold uppercase tracking-wider text-[#F5D76E]">
                         AI Growth Engine
                       </p>
-                      <p className="text-[11px] text-[#B8B8B8]">Rathore Digitals Core</p>
+                      <p className="text-[11px] text-[#B8B8B8]">N.S.Rathore Digitals Core</p>
                     </div>
                   </div>
                   <span className="h-2.5 w-2.5 rounded-full bg-[#F5D76E] shadow-[0_0_12px_#F5D76E]" />

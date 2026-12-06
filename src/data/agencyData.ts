@@ -526,7 +526,7 @@ export const testimonialsList: TestimonialItem[] = [
     companyNamePlaceholder: 'Company Name Placeholder',
     rolePlaceholder: 'Founder / Business Owner (Editable)',
     reviewPlaceholder:
-      '[Editable Testimonial Placeholder] Add verified feedback from your client about how Rathore Digitals helped elevate their brand identity, website experience, or lead generation pipeline.',
+      '[Editable Testimonial Placeholder] Add verified feedback from your client about how N.S.Rathore Digitals helped elevate their brand identity, website experience, or lead generation pipeline.',
     rating: 5,
     initials: 'C1',
     isPlaceholder: true,
@@ -537,7 +537,7 @@ export const testimonialsList: TestimonialItem[] = [
     companyNamePlaceholder: 'Company Name Placeholder',
     rolePlaceholder: 'Marketing Director (Editable)',
     reviewPlaceholder:
-      '[Editable Testimonial Placeholder] Replace this sample text with a real client quote describing their experience working with Rathore Digitals on SEO, social media, or paid advertising.',
+      '[Editable Testimonial Placeholder] Replace this sample text with a real client quote describing their experience working with N.S.Rathore Digitals on SEO, social media, or paid advertising.',
     rating: 5,
     initials: 'C2',
     isPlaceholder: true,
@@ -548,7 +548,7 @@ export const testimonialsList: TestimonialItem[] = [
     companyNamePlaceholder: 'Company Name Placeholder',
     rolePlaceholder: 'E-Commerce Brand Lead (Editable)',
     reviewPlaceholder:
-      '[Editable Testimonial Placeholder] Insert an authentic customer review highlighting communication, creative quality, and business growth achieved with Rathore Digitals.',
+      '[Editable Testimonial Placeholder] Insert an authentic customer review highlighting communication, creative quality, and business growth achieved with N.S.Rathore Digitals.',
     rating: 5,
     initials: 'C3',
     isPlaceholder: true,
@@ -558,9 +558,9 @@ export const testimonialsList: TestimonialItem[] = [
 export const faqItems: FaqItem[] = [
   {
     id: 'faq-1',
-    question: 'What services does Rathore Digitals provide?',
+    question: 'What services does N.S.Rathore Digitals provide?',
     answer:
-      'Rathore Digitals offers end-to-end digital growth services including Social Media Marketing, Website Development, SEO (Search Engine Optimization), Google Ads & Meta Ads, Brand Promotion, Social Media Management, AI-Powered Digital Marketing, Lead Generation, Complete Digital Marketing Solutions, and Content Creation & Graphic Designing.',
+      'N.S.Rathore Digitals offers end-to-end digital growth services including Social Media Marketing, Website Development, SEO (Search Engine Optimization), Google Ads & Meta Ads, Brand Promotion, Social Media Management, AI-Powered Digital Marketing, Lead Generation, Complete Digital Marketing Solutions, and Content Creation & Graphic Designing.',
   },
   {
     id: 'faq-2',
@@ -600,7 +600,7 @@ export const faqItems: FaqItem[] = [
   },
   {
     id: 'faq-8',
-    question: 'How can I contact Rathore Digitals?',
+    question: 'How can I contact N.S.Rathore Digitals?',
     answer:
       'You can submit an inquiry through our Contact section form, reach out instantly using the WhatsApp button, or email/call us using the business contact details listed in the Contact and Footer sections.',
   },

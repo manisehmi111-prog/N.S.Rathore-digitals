@@ -36,7 +36,7 @@ export const BrandLogo: FC<BrandLogoProps> = ({ className = '', showSubtext = fa
       </span>
       <span className="flex flex-col leading-none">
         <span className="font-display text-base sm:text-lg font-bold tracking-[0.12em] text-white uppercase">
-          RATHORE <span className="text-gold-gradient">DIGITALS</span>
+          N.S.RATHORE <span className="text-gold-gradient">DIGITALS</span>
         </span>
         {showSubtext && (
           <span className="mt-1 text-[10px] font-medium tracking-[0.22em] text-[#B8B8B8] uppercase">

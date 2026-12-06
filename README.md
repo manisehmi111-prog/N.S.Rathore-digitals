@@ -1,4 +1,4 @@
-# Rathore Digitals — Official Website
+# N.S.Rathore Digitals — Official Website
 
 **Tagline:** *We Build Brands. We Generate Leads. We Drive Growth.*
 

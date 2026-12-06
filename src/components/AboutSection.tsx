@@ -15,8 +15,8 @@ export const AboutSection: FC = () => {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="About Us"
-          title="WE ARE RATHORE DIGITALS"
-          subtitle="At Rathore Digitals, we believe every business deserves a powerful digital presence. We help brands connect with their audience, increase visibility, generate leads, and achieve growth through innovative digital marketing solutions."
+          title="WE ARE N.S.RATHORE DIGITALS"
+          subtitle="At N.S.Rathore Digitals, we believe every business deserves a powerful digital presence. We help brands connect with their audience, increase visibility, generate leads, and achieve growth through innovative digital marketing solutions."
         />
 
         <motion.p

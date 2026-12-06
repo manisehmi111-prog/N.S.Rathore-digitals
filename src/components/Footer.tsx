@@ -36,7 +36,7 @@ export const Footer: FC<FooterProps> = ({ onSelectService }) => {
             </a>
 
             <p className="text-sm text-[#B8B8B8] leading-relaxed max-w-sm">
-              Rathore Digitals helps startups, small businesses, e-commerce brands, and
+              N.S.Rathore Digitals helps startups, small businesses, e-commerce brands, and
               growing companies scale through AI-powered marketing, creative branding, web
               development, and high-converting lead generation.
             </p>
@@ -121,7 +121,7 @@ export const Footer: FC<FooterProps> = ({ onSelectService }) => {
         </div>
 
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-[#B8B8B8]">
-          <p>&copy; {siteConfig.copyrightYear} Rathore Digitals. All Rights Reserved.</p>
+          <p>&copy; {siteConfig.copyrightYear} N.S.Rathore Digitals. All Rights Reserved.</p>
           <p className="text-[#B8B8B8]/80">
             Crafted for Brand Authority, Lead Generation &amp; Digital Growth.
           </p>

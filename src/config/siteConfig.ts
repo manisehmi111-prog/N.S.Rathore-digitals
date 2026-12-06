@@ -36,7 +36,7 @@ export interface SiteConfig {
 }
 
 export const siteConfig: SiteConfig = {
-  companyName: 'Rathore Digitals',
+  companyName: 'N.S.Rathore Digitals',
   tagline: 'We Build Brands. We Generate Leads. We Drive Growth.',
   supportingTagline:
     'Transform Your Business into a Powerful Digital Brand with Smart Marketing Strategies.',
@@ -47,39 +47,39 @@ export const siteConfig: SiteConfig = {
     phoneHref: 'tel:+910000000000',
     whatsappNumber: '910000000000',
     whatsappPrefill:
-      'Hello Rathore Digitals, I would like to request a free digital marketing consultation.',
+      'Hello N.S.Rathore Digitals, I would like to request a free digital marketing consultation.',
     locationLabel: 'Global Remote & Digital Studio',
     businessHours: 'Mon – Sat | 9:30 AM – 7:00 PM',
   },
   formIntegration: {
     provider: 'formsubmit',
     endpoint: 'https://formsubmit.co/ajax/contact@rathoredigitals.com',
-    subjectPrefix: 'New Consultation Inquiry — Rathore Digitals',
+    subjectPrefix: 'New Consultation Inquiry — N.S.Rathore Digitals',
   },
   socialLinks: [
     {
       name: 'Instagram',
-      label: 'Follow Rathore Digitals on Instagram',
+      label: 'Follow N.S.Rathore Digitals on Instagram',
       href: 'https://instagram.com',
     },
     {
       name: 'LinkedIn',
-      label: 'Connect with Rathore Digitals on LinkedIn',
+      label: 'Connect with N.S.Rathore Digitals on LinkedIn',
       href: 'https://linkedin.com',
     },
     {
       name: 'Facebook',
-      label: 'Visit Rathore Digitals on Facebook',
+      label: 'Visit N.S.Rathore Digitals on Facebook',
       href: 'https://facebook.com',
     },
     {
       name: 'X',
-      label: 'Follow Rathore Digitals on X',
+      label: 'Follow N.S.Rathore Digitals on X',
       href: 'https://x.com',
     },
     {
       name: 'YouTube',
-      label: 'Subscribe to Rathore Digitals on YouTube',
+      label: 'Subscribe to N.S.Rathore Digitals on YouTube',
       href: 'https://youtube.com',
     },
   ],

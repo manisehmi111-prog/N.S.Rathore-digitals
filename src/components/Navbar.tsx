@@ -76,7 +76,7 @@ export const Navbar: FC<NavbarProps> = ({ onConsultationClick }) => {
             handleLinkClick('#home');
           }}
           className="rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D76E]"
-          aria-label="Rathore Digitals Home"
+          aria-label="N.S.Rathore Digitals Home"
         >
           <BrandLogo />
         </a>
