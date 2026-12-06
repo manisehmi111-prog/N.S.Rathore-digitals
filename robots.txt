@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manisehmi111-prog.github.io/rathore-digitals/sitemap.xml
